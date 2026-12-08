@@ -120,7 +120,7 @@ export default function Footer() {
                 </a>
 
                 <a
-                  href="https://www.facebook.com"
+                  href="https://www.facebook.com/profile.php?id=61596804227079"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 rounded-2xl bg-white/90 border border-pink-100 p-3 hover:border-[#EC4899] transition-colors shadow-xs"
