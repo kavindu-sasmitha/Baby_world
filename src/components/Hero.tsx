@@ -1,4 +1,3 @@
-import Image from "next/image";
 import {
   HeartHandshake,
   MessageCircle,
@@ -6,7 +5,8 @@ import {
   Sparkles,
   Truck,
 } from "lucide-react";
-import { HERO_IMAGE, buildWhatsAppUrl } from "@/data/catalog";
+import { buildWhatsAppUrl } from "@/data/catalog";
+import HeroVideoLoop from "./HeroVideoLoop";
 
 export default function Hero() {
   const heroWhatsAppUrl = buildWhatsAppUrl(
@@ -94,43 +94,9 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Right Hero Visual */}
+          {/* Right Hero Visual — Looping Video Showcase */}
           <div className="lg:col-span-6">
-            <div className="relative mx-auto max-w-lg lg:max-w-none">
-              <div className="relative aspect-[4/3] sm:aspect-[5/4] rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-[#E0F2FE]">
-                <Image
-                  src={HERO_IMAGE}
-                  alt="සුවපහසු ඇතිරිල්ලක නිදා සිටින සුන්දර අලුත උපන් බිළිඳෙක්"
-                  fill
-                  priority
-                  className="object-cover"
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#1E293B]/30 via-transparent to-transparent" />
-              </div>
-
-              {/* Floating Soft Boutique Card */}
-              <div className="mt-4 sm:mt-0 sm:absolute sm:-bottom-5 sm:left-6 bg-white/95 backdrop-blur-md border border-pink-100 rounded-2xl p-3.5 shadow-lg flex items-center gap-3 max-w-xs mx-auto sm:mx-0">
-                <div className="relative w-12 h-12 rounded-full overflow-hidden ring-2 ring-[#E0F2FE] shrink-0">
-                  <Image
-                    src="/images/baby-world-logo.jpg"
-                    alt="Baby World සලකුණ"
-                    fill
-                    className="object-cover"
-                    sizes="48px"
-                  />
-                </div>
-                <div className="text-left">
-                  <p className="text-sm font-bold text-[#1E293B]">
-                    <span className="text-[#2563EB]">Baby</span>{" "}
-                    <span className="text-[#EC4899]">World</span> වෙතින්
-                  </p>
-                  <p className="text-xs text-slate-600">
-                    ඔබට අවශ්‍ය ඕනෑම භාණ්ඩයක් WhatsApp මගින් විමසන්න
-                  </p>
-                </div>
-              </div>
-            </div>
+            <HeroVideoLoop />
           </div>
         </div>
       </div>
